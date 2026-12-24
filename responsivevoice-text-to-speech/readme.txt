@@ -4,9 +4,9 @@ Author: ResponsiveVoice
 Donate link: https://responsivevoice.org/wordpress-text-to-speech-plugin/
 Tags: text to speech, tts, accessibility, audio, text to audio
 Requires at least: 6.3
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.3.0
+Stable tag: 2.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -136,6 +136,9 @@ Your existing shortcodes keep working, so no changes are required. A few things 
 4. Enable or disable the WebPlayer on any individual post or page.
 
 == Changelog ==
+
+= Version 2.3.1 =
+* keep account read-aloud features off on the settings page and in the block editor
 
 = Version 2.3.0 =
 * identify the plugin with a generator meta tag
@@ -448,5 +451,5 @@ They have *not* been removed from the platform, and will continue to work in exi
 
 == Upgrade Notice ==
 
-= 2.3.0 =
+= 2.3.1 =
 * Upgrade the plugin for the latest improvements.
